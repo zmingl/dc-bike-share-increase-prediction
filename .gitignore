@@ -1,0 +1,20 @@
+# Data files
+# data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDEs
+.idea/
+
+# OS-specific
+.DS_Store
